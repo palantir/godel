@@ -73,8 +73,8 @@ github.com/palantir/pkg/specdir v1.4.0 h1:rhDOb2OehhLEYw7dR+gBKlT9iS2f8jlVXHa/6v
 github.com/palantir/pkg/specdir v1.4.0/go.mod h1:lccMX+mjwigJiM0XKwBeKc4gZcaSsbnx1acM4xayhCw=
 github.com/palantir/witchcraft-go-error v1.53.0 h1:qZ4f0MZO8EsdCVl9yd4lintD4idb3BVzAgAF2pwaTOM=
 github.com/palantir/witchcraft-go-error v1.53.0/go.mod h1:MwOgYH0JWRrLPBI/SbMLHi3Ib9wJ2zwzlgWKj5kodko=
-github.com/palantir/witchcraft-go-params v1.51.0 h1:YtpoTK3WIcmSvsg+5RH1JqjF6xVzMHVgpAvIFVfpGgM=
-github.com/palantir/witchcraft-go-params v1.51.0/go.mod h1:12K0HWtdMRULr0FHr/lvV2JvEodvPo1rpurliig9W20=
+github.com/palantir/witchcraft-go-params v1.52.0 h1:D0PaavCAkrpUSYuhAe7X0S2YFns6j8pZhiPWoUnjepA=
+github.com/palantir/witchcraft-go-params v1.52.0/go.mod h1:kEN3X0ZgXYQjgpFEYmGBmxYXVUSWeb+VlLQBmudqX7o=
 github.com/pierrec/lz4/v4 v4.1.2/go.mod h1:gZWDp/Ze/IJXGXf23ltt2EXimqmTUXEy0GFuRQyBid4=
 github.com/pierrec/lz4/v4 v4.1.35 h1:gb6cKNrUwWd1R9W3Vo5o+ahQ61JgPMQmNJQqPkmrW7I=
 github.com/pierrec/lz4/v4 v4.1.35/go.mod h1:R7aiqKav9M7+k1JW19D7y7rcavDvw9Te/YTdFJyNXBs=

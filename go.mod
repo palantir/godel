@@ -45,7 +45,7 @@ require (
 	github.com/nwaples/rardecode v1.1.3 // indirect
 	github.com/palantir/pkg v1.5.0 // indirect
 	github.com/palantir/witchcraft-go-error v1.53.0 // indirect
-	github.com/palantir/witchcraft-go-params v1.51.0 // indirect
+	github.com/palantir/witchcraft-go-params v1.52.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.35 // indirect
 	github.com/ulikunitz/xz v0.5.18 // indirect
 	github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8 // indirect
