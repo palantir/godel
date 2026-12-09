@@ -37,12 +37,12 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.distgo:dist-plugin:1.120.0",
+					ID: "com.palantir.distgo:dist-plugin:1.121.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "fbca26ca18095a741c487f4e71e975c8c1f28f8f6a607183c0bf466b6ba28fb3",
-						"darwin-arm64": "e9d64512de5e110c721d9a372fb894b99bda7974008af5a09f61a3b59688a1bc",
-						"linux-amd64":  "df031c74c226a3288f944bc7d053d259d8bdf6fe627a6b60f9602e3c8571ffa1",
-						"linux-arm64":  "82be9ab7d4b2b24d511cc46311416f2612f4e3ff763e8a3a333112f21fcb4bc7",
+						"darwin-amd64": "187179c433589a9d168877eda61486affc7381873ca2e6df7078c46d17e8bdf0",
+						"darwin-arm64": "4f27f1b864094444e490bd88a8ea154caefb76d43e1b290352f2bf940871c2af",
+						"linux-amd64":  "32240d596b765c857573d2c8d39b8f2a70dafacee7b632a93c759c8c0c782bd4",
+						"linux-arm64":  "4f269eb28c25b0a603f9e527738edfec570e86db980f2b9343ec3892d63b2099",
 					},
 				}),
 			}),
@@ -50,24 +50,24 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.godel-format-plugin:format-plugin:1.66.0",
+					ID: "com.palantir.godel-format-plugin:format-plugin:1.67.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "091caf16269af22c74ad569675a60c121eb404b701b8c100634d2fbab3dfd60e",
-						"darwin-arm64": "66415f7988eac1355d4c73b6009f3da9e61ca0a64370a6ea01d0543688beabc3",
-						"linux-amd64":  "f6730a4c9a047a4fe8519444bb20b61b4f6413ceb02a99c57b3ed28dd3dd8b7f",
-						"linux-arm64":  "6ccc872d676cf1663e332a759429b11fa2106d5ef720b374f362cda5cd2ba928",
+						"darwin-amd64": "a680507f8b6369fd99ad19fa6adf77ab0c6cd3177c66abbe9d3d8f2f872cae90",
+						"darwin-arm64": "23d8ce387d0b832d8a7131bd6c48ff301b14c32918433145e807b490e5a24b96",
+						"linux-amd64":  "35bde7a4ac9e69b3e6855380174767101d4b99dc63020b5056a33228ba33d671",
+						"linux-arm64":  "5363849a1544ff4f5eb87a3b8b207b93fdd24c57caea0521102762e1b80fc2f6",
 					},
 				}),
 			}),
 			Assets: config.ToLocatorWithResolverConfigs([]config.LocatorWithResolverConfig{
 				{
 					Locator: config.ToLocatorConfig(config.LocatorConfig{
-						ID: "com.palantir.godel-format-asset-ptimports:ptimports-asset:1.66.0",
+						ID: "com.palantir.godel-format-asset-ptimports:ptimports-asset:1.68.0",
 						Checksums: map[string]string{
-							"darwin-amd64": "0521c89bfd544385a02a8437088c1b3990600deae6e6b1edd6bc5cb3ee762c5e",
-							"darwin-arm64": "a32ca179733ea6071d59b4eaec820b4119770f4f0b8feb21f7d3c381122ec9d8",
-							"linux-amd64":  "24aa41eba11520a3452b65b584b1e7c3b3f73efc9bcea43bf4fd2fdc8634eda8",
-							"linux-arm64":  "2d2ad56789f1675f95f3a8ea412e18e2723ecdaf8598d5e48042c0b940f924e5",
+							"darwin-amd64": "c7859674c9639800a807b1a4b2cec87111344839094a7e074358c03b03082c66",
+							"darwin-arm64": "37714b5f3224ec6be11df77f11e65a52611df2fc1316a058f83d67f5e6d01110",
+							"linux-amd64":  "c1d602af46fff6b537c2eebb12b4a5e8eb2a5812f5eca858cd2080405c803d51",
+							"linux-arm64":  "090f2548341444d83134ab68a76e3b20f02f706b9a4d29e9cfd72302b0d1abf5",
 						},
 					}),
 				},
@@ -76,12 +76,12 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.godel-goland-plugin:goland-plugin:1.60.0",
+					ID: "com.palantir.godel-goland-plugin:goland-plugin:1.61.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "8fb2ff06e3510f539ad3a13d938acb741fc9cdcf6bbd72f84ae19b0a5e282e9e",
-						"darwin-arm64": "9fbb8e5826bd6dfe2034732a760b8ca3acdf7defe21c64c60f5078a7c3ab97ba",
-						"linux-amd64":  "bea858a6529962d1fd00388d326989aaf916789cef4832a0719b99d59da57aee",
-						"linux-arm64":  "e13d1842bd88ae10bff7fdcb9691e54760ba854d95bc756e5dae4830368ed703",
+						"darwin-amd64": "de719952eb3babab395de7cd7d5670d7b7b65d8a9364cd59a65eef53d03617a1",
+						"darwin-arm64": "c1c2aa2b3172a66695e4c057270e90323e776e3b107853bcf9f4fcbff05f249b",
+						"linux-amd64":  "0eddaf83b819902d9d441f5ed90a250cdf18ad022f615a9bd433220d21d36cf1",
+						"linux-arm64":  "6fc4047157c39b1e21aa1f6b001106e01d6568512c186b2c4718709dc09261d0",
 					},
 				}),
 			}),
@@ -89,30 +89,30 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.godel-golangci-lint-plugin:golangci-lint-plugin:0.46.0",
+					ID: "com.palantir.godel-golangci-lint-plugin:golangci-lint-plugin:0.47.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "2f89f05fffcbe258ec906166c174bc4a878326c94ef1b28359e57b2496ff632d",
-						"darwin-arm64": "3ad731688614035f3224ee65b4024f9ab80718b78615cafd37489f558d743a01",
-						"linux-amd64":  "18cb1bf8f3237e78f0158984ca94e02227dd82669ec57e53900f73b05d30de83",
-						"linux-arm64":  "f8ab9201e51fc2df924ed3c7abbb5bf4d6cedc6dfe45b847fa50fb218e5f39e6",
+						"darwin-amd64": "8e1991771345b0c2d3975799fbb5a436f922751800b2590be9297f82ab28342e",
+						"darwin-arm64": "d002b63ef3cebf93ec3eebe3f17f67df9181041cb7e9b49cb7e60b8458116686",
+						"linux-amd64":  "18f4dcb5474e4482391e805e12f6078ccda8ef736e3468ea107495deba4b3d2a",
+						"linux-arm64":  "86d72c3c49e434dd517fc3e6ac78646526418eaf2a907d2aa943dee9304146d6",
 					},
 				}),
 			}),
 			Assets: config.ToLocatorWithResolverConfigs([]config.LocatorWithResolverConfig{
 				{
 					Locator: config.ToLocatorConfig(config.LocatorConfig{
-						ID: "com.palantir.golangci-lint-palantir:golangci-lint-palantir:0.63.0",
+						ID: "com.palantir.golangci-lint-palantir:golangci-lint-palantir:0.64.0",
 						Checksums: map[string]string{
-							"darwin-amd64": "3f136e5344f9b19b15f93a71c91d331363d40058cec07324b9d7100ef251b923",
-							"darwin-arm64": "3f43d1e5821f0ef809885cb2609e6c2875ad954e202f4b69fefc7c736283fcff",
-							"linux-amd64":  "0e54d69a0083989e1bf43a60433a557d2b985ee232c5b3c40f85900ff23a8500",
-							"linux-arm64":  "d6d70887b29f9a03c76c4cbb340b3b56568785555b9c042c8dc6606a36d165d3",
+							"darwin-amd64": "f11dbea9b7db263c9c3e659bca7c5953e20b51382f32713a17584334241457fb",
+							"darwin-arm64": "66cc67755a1553acaa82b1f5ccaee147b3145085d143a6a0c33c772168c53119",
+							"linux-amd64":  "67b8671b2869dbe6ae4337c62f7f01bd2227862f3c52a2453b11b1c28377e232",
+							"linux-arm64":  "ee0b9b54718145ae2b84e038e2574334f5bc7cb5c93d28f58090ca02abde481e",
 						},
 					}),
 				},
 				{
 					Locator: config.ToLocatorConfig(config.LocatorConfig{
-						ID: "com.palantir.golangci-lint-palantir:golangci-lint-palantir-config:0.63.0",
+						ID: "com.palantir.golangci-lint-palantir:golangci-lint-palantir-config:0.64.0",
 						Checksums: map[string]string{
 							"darwin-amd64": "b297a9384c93a7f63bd1cda880e9827bd04e7cf12ef2dac1ba8cb6426e1a175c",
 							"darwin-arm64": "b297a9384c93a7f63bd1cda880e9827bd04e7cf12ef2dac1ba8cb6426e1a175c",
@@ -126,12 +126,12 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.godel-license-plugin:license-plugin:1.62.0",
+					ID: "com.palantir.godel-license-plugin:license-plugin:1.63.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "7e6362b6f079e951c4e45f0b7e1b27bf2592db34a1cc445ad20c8bdedbc7f205",
-						"darwin-arm64": "8f1e8bde4175d1db68b012a0f4b33d743b62e8d70bc7e1a6cfe48142ca08c2d5",
-						"linux-amd64":  "e3c7cc2d284220e4bb774a3fe14a8b802f9e7d19982f94b5b25239fe5bbe9295",
-						"linux-arm64":  "ce9a53917616a7319fcbc598ca38891b7eb37eee2c949018dcb06184359846c3",
+						"darwin-amd64": "5823dc125387e45bce32256f042a7b6f1bca8a48ec44c7ebff6737384910e2ca",
+						"darwin-arm64": "24091624cd150290ec58e60252887ec5a3f3b0674d8894af8b7471627c4e005e",
+						"linux-amd64":  "150a9076e8947f77e96751819a143aa9490c4c04430f3ec54f79db097eae9498",
+						"linux-arm64":  "77ce0ff024d5a7c5a1b574a286ebfe5edc1bc07278872048bb14f4dab6c21407",
 					},
 				}),
 			}),
@@ -139,12 +139,12 @@ var defaultPluginsConfig = config.PluginsConfig{
 		{
 			LocatorWithResolverConfig: config.ToLocatorWithResolverConfig(config.LocatorWithResolverConfig{
 				Locator: config.ToLocatorConfig(config.LocatorConfig{
-					ID: "com.palantir.godel-test-plugin:test-plugin:1.62.0",
+					ID: "com.palantir.godel-test-plugin:test-plugin:1.63.0",
 					Checksums: map[string]string{
-						"darwin-amd64": "ebe7a49039a26cd8792bdcd887b35077125a85e17ba3e1f1a4c36d4e3686a4af",
-						"darwin-arm64": "38db323c3d3fd03be1e5a6b64c29aab5623470f27e07fb909e5ba8bb2ce1fc2c",
-						"linux-amd64":  "7594440785026ad474e67e98911b416fafa21b715fdd1d7c9003587dc8c949f5",
-						"linux-arm64":  "7db2b2373cc39737874ccf43b87af0407190e84c1f952181ee61793259665f05",
+						"darwin-amd64": "86289550c3daf74ae2c50fbf147de8631d7f32e4a5e8d6947b4e3f9fc92c8824",
+						"darwin-arm64": "6dc141def9174eaae8c0010859fd0b304442e0f39d29923bb5e8d73f4e359659",
+						"linux-amd64":  "185270d01527a9e60136235166e03d652be58655c33f44dbdcff78b4e72e2884",
+						"linux-arm64":  "51629a4d550fea0e572f4a73ffbeec1b89fb059bb8b09dc197afd7c65cf29057",
 					},
 				}),
 			}),
