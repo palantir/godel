@@ -54,7 +54,7 @@ var defaultPluginsConfig = config.PluginsConfig{
 					Checksums: map[string]string{
 						"darwin-amd64": "a680507f8b6369fd99ad19fa6adf77ab0c6cd3177c66abbe9d3d8f2f872cae90",
 						"darwin-arm64": "23d8ce387d0b832d8a7131bd6c48ff301b14c32918433145e807b490e5a24b96",
-						"linux-amd64":  "35bde7a4ac9e69b3e6855380174767101d4b99dc63020b5056a33228ba33d671",
+						"linux-amd64":  "",
 						"linux-arm64":  "5363849a1544ff4f5eb87a3b8b207b93fdd24c57caea0521102762e1b80fc2f6",
 					},
 				}),
